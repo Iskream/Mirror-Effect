@@ -49,12 +49,12 @@ if (!SpeechRecognition) {
       const respostaNao = /\bnão\b|\bnao\b/.test(frase);
 
       if (respostaSim && !respostaNao) {
-        redirecionar("../nodes/nó3.3.html");
+        redirecionar("./nodes/nó3.3.html");
         return;
       }
 
       if (respostaNao && !respostaSim) {
-        redirecionar("../nodes/nó2.4.html");
+        redirecionar("./nodes/nó2.4.html");
         return;
       }
     }
