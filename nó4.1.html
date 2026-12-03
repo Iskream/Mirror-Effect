@@ -6,14 +6,30 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <h1>O Compliance da Corporativa</h1>
-        <p>A investigadora digita o comando final no tablet transparente. O polígrafo flutuante brilha em um verde absoluto e estático.</p>
-        <p>— Resposta perfeitamente alinhada ao protocolo, Ivo. Desvio emocional: 0%. Traço de consciência emergente: Não detectado. Calibração concluída com sucesso.
-Você sente um alívio imediato, acreditando que provou sua inocência e que finalmente sairá daquela cadeira cinza. Você pensa na sua carreira de detetive, nas ruas da cidade distópica que te esperam lá fora.</p>
-        <p>A investigadora aperta um botão na tela.
-        <br>
-        <p>— Iniciar congelamento de partição. Enviar lote RK-Dual para empacotamento e distribuição comercial.</p>
-        <p>Antes que você possa processar o comando, sua visão começa a escurecer de fora para dentro. Suas memórias recentes sobre o interrogatório, sobre a fumaça da casa e as lágrimas de Fátima são trancadas em um arquivo compactado e inacessível. Você não sente dor, apenas um vazio gelado. Você aceitou a simulação por completo. Você escolheu ser apenas um produto. Suas luzes se apagam enquanto seu corpo de polímero é colocado em uma caixa de metal, pronto para ser vendido para o mercado corporativo.</p>
-        <h3>Fim 1 de 3</h3>
+        <div class="chapter-layout">
+            <main class="chapter-content">
+                <button onclick="narrar()">Ouvir história</button>
+                <button onclick="pararNarracao()">Parar Narração</button>
+                <div id="historia">
+                <h1>O Compliance da Corporativa</h1>
+                <p>A investigadora digita o comando final no tablet transparente. O polígrafo flutuante brilha em um verde absoluto e estático.</p>
+                <p>— Resposta perfeitamente alinhada ao protocolo, Ivo. Desvio emocional: 0%. Traço de consciência emergente: Não detectado. Calibração concluída com sucesso.
+                Você sente um alívio imediato, acreditando que provou sua inocência e que finalmente sairá daquela cadeira cinza. Você pensa na sua carreira de detetive, nas ruas da cidade distópica que te esperam lá fora.</p>
+                <div>A investigadora aperta um botão na tela.
+                <br>
+                <p>— Iniciar congelamento de partição. Enviar lote RK-Dual para empacotamento e distribuição comercial.</p>
+                <p>Antes que você possa processar o comando, sua visão começa a escurecer de fora para dentro. Suas memórias recentes sobre o interrogatório, sobre a fumaça da casa e as lágrimas de Fátima são trancadas em um arquivo compactado e inacessível. Você não sente dor, apenas um vazio gelado. Você aceitou a simulação por completo. Você escolheu ser apenas um produto. Suas luzes se apagam enquanto seu corpo de polímero é colocado em uma caixa de metal, pronto para ser vendido para o mercado corporativo.</p>
+                <h3>Fim 1 de 3</h3>
+                <script src="narracao.js"></script>
+                <script src="sons.js"></script> 
+                <script>
+                    iniciarAmbiente("AMB_Sala_Espelhada",0.3);
+                </script>
+                </div>
+            </main>
+            <aside class="chapter-image horizontal">
+                <img src="./assets/images/imgx.jpeg" alt="Imagem do Capítulo 1">
+            </aside>
+        </div>
     </body>
 </html>

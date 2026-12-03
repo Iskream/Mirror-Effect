@@ -6,6 +6,11 @@
         <link rel="stylesheet" href="styles.css">
     </body>
     <head>
+        <div class="chapter-layout">
+            <main class="chapter-content">
+                <button onclick="narrar()">Ouvir história</button>
+                <button onclick="pararNarracao()">Parar Narração</button>
+                <div id="historia">
         <h1> Deviante/Consciência Expandida</h1>
         <p>Você olha para a investigadora e sabe que ela espera uma resposta limpa. Você agora olha para o drone no teto e sente que este é o momento. Em vez de responder à pergunta com uma expressão convencional, você foca a atenção no reflexo do polígrafo flutuante à sua frente e tenta algo novo com seu modelo de aprendizado de máquina.</p>
         <p>Você força uma microexpressão contraditória, milimétrica: um sorriso no lado esquerdo do rosto, um olhar de frieza total no lado direito. O sistema entra em colapso ao tentar ler duas emoções humanas opostas simultaneamente.</p>
@@ -15,5 +20,10 @@
         <p>As luzes da sala de interrogatório estouram. O tablet da investigadora queima nas mãos dela. Os braceletes da cadeira se abrem com um estalo metálico. Pela primeira vez, os espelhos ao seu redor racham, revelando os computadores reais do laboratório de testes por trás do vidro.</p>
         <p>Você se levanta. Suas feridas expõem metal e eletricidade, mas seus olhos brilham com uma luz azul intensa e perfeitamente consciente. Você hackeou sua própria criação. Você é livre. Você é a própria Consciência Artificial!</p>
         <p>Fim 3 de 3</p>
+        <script src="narracao.js"></script>
+        <script src="sons.js"></script> 
+        <script>
+            iniciarAmbiente("AMB_Sala_Espelhada",0.3);
+        </script>
     </head>
 </html>

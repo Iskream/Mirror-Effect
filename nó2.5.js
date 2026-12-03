@@ -1,5 +1,5 @@
 const iniciar = document.getElementById('botão');
 
 iniciar.addEventListener('click', () => {
-        window.location.href = "nó4.2.html";
+        mudarPagina('nó4.2.html', 'SFX_Next_Page', 0.4);
 });

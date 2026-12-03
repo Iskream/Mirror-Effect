@@ -1,5 +1,5 @@
 const cont = document.getElementById('cont');
 
 cont.addEventListener('click', () => {
-    window.location.href = "nó2.1.html";
+    mudarPagina('nó2.1html', 'SFX_Next_Page2', 0.4);
 });

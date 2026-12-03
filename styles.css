@@ -385,19 +385,178 @@ a:hover {
     box-shadow: var(--shadow);
 }
 
+
+/* ========================================
+   TIPOGRAFIA MOBILE
+======================================== */
+
 @media (max-width: 850px) {
 
     .chapter-image {
+        order: 1;
+    }
+
+    .chapter-content {
+        order: 2;
+    }
+
+    .chapter-options {
+        order: 3;
+    }
+    
+    .chapter-content h1,
+    .chapter-content h2,
+    .chapter-content h3 {
+        line-height: 1.3;
+        overflow-wrap: break-word;
+    }
+
+    .chapter-content p {
+        font-size: 15px;
+        line-height: 1.75;
+
+        margin-bottom: 16px;
+
+        text-align: left;
+
+        overflow-wrap: break-word;
+    }
+
+}
+
+
+/* ========================================
+   RESPONSIVIDADE - TABLETS E CELULARES
+======================================== */
+
+@media (max-width: 850px) {
+
+    /* Layout principal */
+    .chapter-layout {
+        display: flex;
+        flex-direction: column;
+
+        width: 100%;
+        max-width: 100%;
+
+        gap: 24px;
+
+        padding: 20px 16px;
+
+        align-items: stretch;
+    }
+
+    /* Conteúdo textual */
+    .chapter-content {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        order: 1;
+    }
+
+    /* Imagens */
+    .chapter-image {
         position: static;
+
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        margin: 0 auto;
+
+        order: 2;
+
+        transform: none;
     }
 
-    .chapter-image.horizontal:hover {
-        transform: scale(1.03);
-        transform-origin: center center;
+    .chapter-image img {
+        display: block;
+
+        width: 100%;
+        height: auto;
+
+        max-width: 100%;
+        max-height: 65vh;
+
+        object-fit: contain;
     }
 
+    /* Desativa a expansão do hover */
+    .chapter-image.horizontal:hover,
     .chapter-image.vertical:hover {
-        transform: scale(1.05);
+        width: 100%;
+        max-width: 100%;
+
+        transform: none;
+    }
+
+    .chapter-image.vertical {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .chapter-image.vertical img {
+        width: auto;
+        max-width: 100%;
+
+        max-height: 65vh;
+
+        margin: 0 auto;
+    }
+
+}
+
+
+
+/* ========================================
+   TIPOGRAFIA MOBILE
+======================================== */
+
+@media (max-width: 850px) {
+
+    .chapter-content h1,
+    .chapter-content h2,
+    .chapter-content h3 {
+        line-height: 1.3;
+        overflow-wrap: break-word;
+    }
+
+    .chapter-content p {
+        font-size: 15px;
+        line-height: 1.75;
+
+        margin-bottom: 16px;
+
+        text-align: left;
+
+        overflow-wrap: break-word;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .chapter-layout {
+        padding: 16px 14px;
+        gap: 20px;
+    }
+
+    .chapter-content h1 {
+        font-size: 25px;
+    }
+
+    .chapter-content h2 {
+        font-size: 21px;
+    }
+
+    .chapter-content p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+
+    .chapter-image {
+        padding: 6px;
     }
 
 }

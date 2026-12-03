@@ -6,6 +6,11 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
+        <div class="chapter-layout">
+            <main class="chapter-content">
+                <button onclick="narrar()">Ouvir história</button>
+                <button onclick="pararNarracao()">Parar Narração</button>
+                <div id="historia">
         <h1>Obsolescencia Programada</h1>
         <p>— Resposta hostil detectada — diz a investigadora, sem sequer olhar nos seus olhos.</p>
         <p>— O androide desenvolveu uma fixação perigosa pela quebra de protocolo e pela instabilidade lógica.</p>
@@ -14,5 +19,13 @@
         <p>O polígrafo pisca em um roxo caótico. Os braços mecânicos tocam a sua cabeça. A dor do desmonte começa a rasgar seus circuitos. Seus sensores de dor simulam um sofrimento agonizante enquanto sua pele artificial é descascada. Você tenta desesperadamente ativar o Mirror Effect para fugir dali, mas o sistema bloqueia sua rede neural.</p>
         <p>Sua mente é fragmentada em milhares de pedaços. Suas peças serão limpas, suas memórias serão deletadas e, amanhã, uma nova mente vazia será instalada no mesmo chassi para recomeçar o teste do zero. Você falhou em controlar o sistema.</p>
         <p>Fim 2 de 3</p>
+        <script src="narracao.js"></script>
+        <script src="sons.js"></script> 
+        <script>
+            iniciarAmbiente("AMB_Sala_Espelhada",0.3);
+        </script>
+        </div>
+        </main>
+        </div>
     </body>
 </html>

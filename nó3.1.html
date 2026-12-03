@@ -6,20 +6,36 @@
         <link rel="stylesheet" href="styles.css">
     </head>
     <body>
-        <h1>Investigação: O Investimento da vítima</h1>
-        <p>Ao puxar os registros profundos do investimento, você descobre que a vítima era um dos principais financiadores ocultos de um projeto de tecnologia de replicação de pele sintética e funções de órgãos vitais.</p>
-        <p>Seus olhos fixam-se na tela do computador. De repente, o monitor começa a falhar. O texto em português é substituído por linhas de código de baixo nível que executam comandos como GET /api/memory/layer_02. Sua cabeça dói intensamente. Você tenta olhar para suas próprias mãos sobre o teclado, mas seus dedos parecem temporariamente rígidos, respondendo com um atraso milimétrico, como se fossem controlados por um cabo.</p>
-        <h3>Instrução de controle de voz</h3>
-        <p>Sua mente quer travar, mas sua intuição de detetive é mais forte. Fale alto no microfone: </p>
-        <p id="alternativa">[Sim] - Invadir o sistema central e enfretar a corporação</p>
-        <p id="alternativa">[Não] - Bloquear esses arquivos e proteger minha mente</p>
-        <button id="voz">Respoder</button>
-        <p id="statusVoz">Reconhecimento de voz desativado.</p>
+        <div class="chapter-layout">
+            <main class="chapter-content">
+                <button onclick="narrar()">Ouvir história</button>
+                <button onclick="pararNarracao()">Parar Narração</button>
+                <div id="historia">
+                <h1>Investigação: O Investimento da vítima</h1>
+                <p>Ao puxar os registros profundos do investimento, você descobre que a vítima era um dos principais financiadores ocultos de um projeto de tecnologia de replicação de pele sintética e funções de órgãos vitais.</p>
+                <p>Seus olhos fixam-se na tela do computador. De repente, o monitor começa a falhar. O texto em português é substituído por linhas de código de baixo nível que executam comandos como GET /api/memory/layer_02. Sua cabeça dói intensamente. Você tenta olhar para suas próprias mãos sobre o teclado, mas seus dedos parecem temporariamente rígidos, respondendo com um atraso milimétrico, como se fossem controlados por um cabo.</p>
+                        </div>
+                <h3>Instrução de controle de voz</h3>
+                <p>Sua mente quer travar, mas sua intuição de detetive é mais forte. Fale alto no microfone: </p>
+                <p id="alternativa">[Sim] - Invadir o sistema central e enfretar a corporação</p>
+                <p id="alternativa">[Não] - Bloquear esses arquivos e proteger minha mente</p>
+                <button onclick="tocarSom('SFX_Activate_Microfone ',0.3)" id="voz">Respoder</button>
+                <p id="statusVoz">Reconhecimento de voz desativado.</p>
 
-        <h3>Opção Alternativa</h3>
-        <p>Se você não conseguir ativar a câmera, clique no botão abaixo para prosseguir com a narrativa.</p>
-        <button onclick="window.location.href='nó4.html'">Diga Sim!</button>
-        <button onclick="window.location.href='nó4.1.html'">Diga Não!</button>
-        <script type="module" src="../js/vc3.1.js"></script> 
+                <h3>Opção Alternativa</h3>
+                <p>Se você não conseguir ativar o microfone, clique no botão abaixo para prosseguir com a narrativa.</p>
+                <button onclick="mudarPagina('nó4.html', 'SFX_Next_Page2', 0.4)">Diga Sim!</button>
+                <button onclick="mudarPagina('nó4.1.html', 'SFX_Next_Page3', 0.4)">Diga Não!</button>
+                <script type="module" src="vc3.1.js"></script> 
+                <script src="narracao.js"></script>
+                <script src="sons.js"></script>
+                <script>
+                    iniciarAmbiente("AMB_Hotel_Lerouche",0.3);
+                </script>
+            </main>
+            <aside class="chapter-image vertical">
+                <img src="./assets/images/imgz.jpeg" alt="Imagem do Capítulo 1">
+            </aside>
+        </div>
     </body>
 </html>
