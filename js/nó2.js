@@ -106,7 +106,7 @@ function analisar() {
       contador.textContent = `Mantenha o sorriso: ${restante}s`;
 
       if (decorrido >= TEMPO_LIMITE) {
-        finalizar("./nodes/nó2.1.html");
+        finalizar("/nodes/nó2.1.html");
         return;
       }
     } else {
@@ -124,7 +124,7 @@ function analisar() {
       contador.textContent = `Mantenha a expressão séria: ${restante}s`;
 
       if (decorrido >= TEMPO_LIMITE) {
-        finalizar("./nodes/nó2.2.html");
+        finalizar("/nodes/nó2.2.html");
         return;
       }
     }
