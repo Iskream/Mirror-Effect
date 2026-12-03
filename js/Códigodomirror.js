@@ -7,7 +7,7 @@ checkbox.addEventListener('click', () => {
 
 iniciar.addEventListener('click', () => {
     if (concordo.checked) {
-        window.location.href = "../nodes/nó1.html";
+        window.location.href = "/nodes/nó1.html";
     }
 });
 
